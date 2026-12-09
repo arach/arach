@@ -63,6 +63,7 @@ This GitHub repository contains these installable skills:
 | `fleet` | Installing and updating Arach's published tools across his machines |
 | `agent-digest` | Digesting and searching past Codex and Claude Code sessions |
 | `dossier` | Investigating companies and founders, early customers, and changes in the public story |
+| `mcp-ship` | Building and deploying MCP Apps and servers across every installed ADE |
 
 Use `writing` for text written in Arach's voice. For substantive nonfiction or
 a requested Zinsser edit, use `on-writing-well` for structure, development, and
